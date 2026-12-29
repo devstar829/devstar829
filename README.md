@@ -1,64 +1,42 @@
 <a href="https://github.com/devstar829">
-  <img src="./assets/hero.svg" width="100%" alt="Alex Lee — Full-Stack · AI & Agentic Systems · Data Engineering" />
+  <img src="./assets/hero.svg" width="100%" alt="Alex Lee — Staff Software Engineer · C++ Systems · Video Streaming · Robotics &amp; Embedded" />
 </a>
 
 <p align="center">
-  <sub><code>ai agents</code> · <code>llm apps</code> · <code>rag</code> · <code>mcp</code> · <code>healthcare tech</code> · <code>data pipelines</code> · <code>cloud-native</code></sub>
+  <sub><code>c++20</code> · <code>low latency</code> · <code>linux</code> · <code>distributed systems</code> · <code>video streaming</code> · <code>embedded</code> · <code>robotics</code></sub>
 </p>
-
-### `> claude "ship it"`
-
-<img src="./assets/claude-code.svg" width="100%" alt="Animated Claude Code session: I ask Claude to add retries and an eval gate to my triage agent; it reads the file, edits it, runs pytest, and 24 tests pass" />
-
-<br/>
-
-### `> ls ~/projects --featured`
-
-<p align="center">
-  <a href="https://github.com/devstar829/Telehealth_Platform"><img src="./assets/card-telehealth.svg" width="49%" alt="Telehealth Platform" /></a>
-  <a href="https://github.com/devstar829/ChatBot-LangChain"><img src="./assets/card-chatbot-langchain.svg" width="49%" alt="ChatBot LangChain" /></a>
-  <a href="https://github.com/devstar829/Diabetes-risk-prediction"><img src="./assets/card-diabetes-risk.svg" width="49%" alt="Diabetes Risk Prediction" /></a>
-  <a href="https://github.com/devstar829/DatapipeLine-S3-to-Redshift-AirFlow"><img src="./assets/card-s3-redshift.svg" width="49%" alt="S3 to Redshift Pipeline" /></a>
-  <a href="https://github.com/devstar829/VideoStreaming_Django"><img src="./assets/card-video-streaming.svg" width="49%" alt="VideoStreaming Django" /></a>
-  <a href="https://github.com/devstar829/Node.JS-Real-Time-Medication-Reminder-System"><img src="./assets/card-med-reminder.svg" width="49%" alt="Medication Reminder" /></a>
-</p>
-
-<details>
-<summary><b>More builds</b>: microservices, games &amp; challenges</summary>
-<br/>
-
-| Project | What it is |
-|:--|:--|
-| [tictactoe](https://github.com/devstar829/tictactoe) | AI opponent on Spring Boot + RabbitMQ microservices |
-| [tictactoe-2](https://github.com/devstar829/tictactoe-2) | Redis + OAuth 2.0 + Spring Boot microservice |
-| [tictactoe_frontend](https://github.com/devstar829/tictactoe_frontend) | React client for the tictactoe services |
-| [AlertEngine](https://github.com/devstar829/AlertEngine) | Concurrent alerting engine in Java with threads |
-| [Challenge_SpringBoot-Docker](https://github.com/devstar829/Challenge_SpringBoot-Docker) | Web service built to a documented API, containerized |
-| [FastAPI](https://github.com/devstar829/FastAPI) | Python API experiments with FastAPI |
-
-</details>
-
-<br/>
 
 ### `> cat about.md`
 
-I turn messy, real-world problems into working products. Right now I'm focused on **LLM-powered apps and agentic systems**: software that plans, calls tools and finishes the job instead of only answering questions.
-
-```yaml
-role:      full-stack + AI engineer
-building:  tool-using agents · RAG systems · healthcare platforms · ETL pipelines
-exploring: multi-agent orchestration · MCP servers · LLM evaluation
-values:    clean code · shipping fast · humans in the loop for high-stakes calls
-status:    open to remote roles & collaborations
-```
+Staff software engineer with 10+ years in **C++**, from bare-metal firmware to large-scale distributed infrastructure. I like the work close to the machine: finding where the latency goes, and getting it back.
 
 <br/>
 
-<img src="./assets/agent-loop.svg" width="100%" alt="How I build agents: user goal → planner → tools & memory → evaluate → result, looping back when more context is needed" />
+### `> cat career.log`
 
-<br/><br/>
+<img src="./assets/career.svg" width="100%" alt="Career timeline: Universal Robotics 2016 to 2021, Netflix 2022 to 2024, Meta 2024 to present" />
 
-<img src="./assets/stack-orbit.svg" width="100%" alt="Tech stack in orbit: languages at the core, AI & agents in the middle ring, platforms & infra on the outer ring" />
+- **Meta** · Staff Software Engineer · *2024 – present*<br/>Low-latency C++ services, RPC and storage infrastructure.
+- **Netflix** · Senior Software Engineer · *2022 – 2024*<br/>C++ video playback for TV devices, including AV1 and adaptive bitrate streaming.
+- **Universal Robotics** · Software Engineer · *2016 – 2021*<br/>Firmware, device drivers, real-time control and sensor fusion.
+
+🎓 B.S. in Computer Science, Massachusetts Institute of Technology, 2016
+
+<br/>
+
+### `> ls ~/stack`
+
+<img src="./assets/stack-orbit.svg" width="100%" alt="Tech stack in orbit: languages at the core, systems and infrastructure in the middle ring, media, embedded and tooling on the outer ring" />
+
+<br/>
+
+### `> ls ~/side-projects`
+
+| Project | What it is |
+|:--|:--|
+| [VideoStreaming_Django](https://github.com/devstar829/VideoStreaming_Django) | Live video streaming with OpenCV and TensorFlow |
+| [AlertEngine](https://github.com/devstar829/AlertEngine) | Multithreaded alert execution engine in Java |
+| [S3 to Redshift pipeline](https://github.com/devstar829/DatapipeLine-S3-to-Redshift-AirFlow) | Airflow pipeline that loads S3 data into AWS Redshift |
 
 <br/>
 
@@ -71,5 +49,5 @@ status:    open to remote roles & collaborations
 </picture>
 
 <p align="center">
-  <sub>✦ Building agents that finish the job ✦</sub>
+  <sub>✦ From bare metal to distributed systems ✦</sub>
 </p>
